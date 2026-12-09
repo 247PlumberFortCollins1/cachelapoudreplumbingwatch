@@ -1,0 +1,40 @@
+site_name: Cache la Poudre Plumbing Watch
+site_description: Water heater replacement costs, tank vs tankless, venting, permits and how to read a quote, explained for Colorado homeowners.
+docs_dir: docs
+use_directory_urls: true
+
+theme:
+  name: readthedocs
+  custom_dir: overrides
+  navigation_depth: 2
+  titles_only: true
+  sticky_navigation: true
+  collapse_navigation: false
+  locale: en
+
+nav:
+  - Home: index.md
+  - Replacement Costs: water-heater-replacement-costs-tank-vs-tankless.md
+  - Venting and Permits: water-heater-venting-gas-line-and-permits.md
+  - Tank vs Tankless: tank-vs-tankless-colorado-homes.md
+  - Reading a Quote: how-to-read-a-water-heater-quote.md
+  - Cost Calculator: water-heater-cost-comparison-calculator.md
+  - About: about.md
+  - Contact: contact.md
+  - Privacy and Disclaimer: privacy.md
+
+markdown_extensions:
+  - tables
+  - attr_list
+  - md_in_html
+  - admonition
+  - toc:
+      permalink: false
+
+extra_css:
+  - assets/css/extra.css
+
+extra_javascript:
+  - assets/js/site.js
+
+copyright: "&copy; 2026 Cache la Poudre Plumbing Watch. All rights reserved."
